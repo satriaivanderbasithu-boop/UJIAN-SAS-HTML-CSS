@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">                             
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Data Pengunjung</title>
+	<style>
+	
+	 .body {
+		background-color: #181D31;
+	 }
+		
+	.navbar {
+		background-color: #181D31;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 10px 25px;
+		display: flex;
+	}	
+	
+	.judul {
+		font-family: 'Montserrat', sans-serif;
+		font-size: 30px;
+		font-weight: 900;
+		color: white;
+		
+	}
+	.sub-judul {
+		font-size: 14px;
+		color: gray;
+	}
+	.menu {
+		list-style: none;
+		display: flex;
+		gap: 20px;
+	}
+	.menu a {
+		color: white;
+		text-decoration: none;
+	}
+	.menu a hover {
+		color: blue;
+	}
+	
+	.menu li a {
+	font-family: 'Montserrat', sans-serif;
+	color: white;
+	text-decoration: none;
+	font-size: 20px;
+	transition: 0.3s;
+	display: flex;
+	
+	color: white;
+	padding: 5px 10px;
+	text-decoration: none;
+	font-weight: bold;
+	}
+	
+	.menu li a:hover {
+		color: #7cf083;
+		}
+
+	.h1 {
+		color: white;
+		font-family: 'Montserrat', sans-serif;
+		font-weight: none;
+		font-size: 35px;
+		text-align: center;
+	}
+	
+	.card {
+		padding: 25px;
+		width: 300px;
+		border: 1px solid#7cf083;
+		overflow: hidden;
+		box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+		border-radius: 15px;
+	}
+	
+	.card-img {
+		width: 150px;
+		height: 150px;
+		border-radius: 100%;
+		object-fit: cover;
+		display: block;
+		margin: 0 auto;
+	}
+	
+	.card-title {
+		color: white;
+		font-size: 18px;
+		margin: 10px 0 5px;
+	}
+	
+	.card-subtitle {
+		color: white;
+		font-size: 10px;
+		margin: 10px 0 5px;
+		text-align: center;
+	}
+	
+	.card-btn {
+		display: inline-block;
+		background-color: white;
+		color: black;
+		padding: 10px 20px;
+		border-radius: 5px;
+		margin-top: 10px;
+		text-decoration: none;
+		margin: 10px 5px;
+		text-align: center;
+		
+	}
+	
+	.container {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 20px;
+		justify-content: center;
+		padding-top: 20px;
+	}
+	</style>
+</head>
+<body class="body">
+
+	<nav class="navbar">
+		<div class="logo">
+				<div class="text-logo">
+			<div class="judul">PORTOFOLIO</div>
+		</div>
+		</div>
+			<ul  class="menu">
+			<li><a href="file:///D:/satria/Tugas%20Projek%20html%20css%20rumah/projek.html#">Home</a></li>
+			<li><a href="#">Profil</a></li>
+			<li><a href="#">Contact</a></li>
+			<li><a href="file:///D:/satria/Tugas%20Projek%20html%20css%20rumah/guest.html">Guest</a></li>
+			</ul>
+</nav>
+
+<h1 class="h1">Data Yang Berkunjung</h1>
+<div class="container">
+<div class="card">
+<center>
+	<img class="card-img" src="assets/boluu3.jpeg">
+	<h3 class="card-title">
+		Satria 
+	</h3>
+	<p class="card-subtitle">
+		@si_bowluu
+	</p>
+	<button class="card-btn">
+		Lihat Profil
+	</button>
+	</div>
+</center>	
+	
+<div class="card">
+	<img class="card-img" src="assets/kaciww.jpeg">
+	<center>
+	<h3 class="card-title">
+		Ivander
+	</h3>
+	<p class="card-subtitle">
+		@elpunky08
+	</p>
+	<button class="card-btn">
+		Lihat Profil
+	</button>
+</div>
+  </center>
+<div class="card">
+	<img class="card-img" src="assets/boluu1.jpeg">
+	<center>
+	<h3 class="card-title">
+		Basithu
+	</h3>
+	<p class="card-subtitle">
+		@cihuyy_aje
+	</p>
+	<button class="card-btn">
+		Lihat Profil
+	</button>
+</div>
+</center>
+</div>
+</body>
+</html>
